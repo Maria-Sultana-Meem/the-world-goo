@@ -19,7 +19,7 @@ const Countries = ({contriesPromise}) => {
   return (
     <>
     <h1  className='max-w-6xl mx-auto font-bold text-3xl mt-5 text-green-700'>Total Countries : {countries.length}</h1>
-    <h3 className='max-w-6xl mx-auto font-bold text-2xl mt-5 text-red-700'>Total Country Visited :{visitedCountries.length}</h3>
+    <h3 className='max-w-6xl mx-auto font-bold text-2xl mt-5 text-red-700'>Total  Visited Country :{visitedCountries.length}</h3>
     <h3 className='max-w-6xl mx-auto font-bold text-2xl mt-5 text-red-700'>Total Visited Flags :{visitedFlags.length}</h3>
 
     <ol  className='max-w-6xl mx-auto font-bold text-xl list-decimal mt-5 text-blue-700' >
